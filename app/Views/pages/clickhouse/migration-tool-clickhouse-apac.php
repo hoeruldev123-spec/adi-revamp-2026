@@ -535,7 +535,7 @@ $t = $copy[$lang];
                     <span class="hidden text-xl font-extrabold tracking-tight text-adi-blue">All Data International</span>
                 </a>
                 <span class="h-5 w-px bg-slate-200" aria-hidden="true"></span>
-                <a href="#clickhouse" class="flex items-center" aria-label="ClickHouse">
+                <a href="https://clickhouse.com/?utm_source=alldataint.com&utm_medium=referral&utm_campaign=migration_tool_clickhouse_apac&utm_content=article" class="flex items-center" aria-label="ClickHouse">
                     <img src="<?= e($clickhouseLogoUrl) ?>" alt="ClickHouse" class="h-5 w-auto object-contain sm:h-6" loading="lazy">
                 </a>
             </div>
