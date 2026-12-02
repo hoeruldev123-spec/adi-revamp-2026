@@ -51,6 +51,25 @@ $copy = [
             'Engineer-approved steps',
             'Reconciled to the cent',
         ],
+        'formTitle' => 'Book a One-Day Assessment',
+        'formSubtitle' => 'Share your current warehouse setup and our APAC engineering team will reach out.',
+        'formFullName' => 'Full Name',
+        'formFullNamePh' => 'Alex Tan',
+        'formEmail' => 'Work Email',
+        'formEmailPh' => 'alex@company.com',
+        'formCompany' => 'Company',
+        'formCompanyPh' => 'Acme Corp',
+        'formJobTitle' => 'Job Title',
+        'formJobTitlePh' => 'Head of Data / Architect',
+        'formPhone' => 'Phone Number',
+        'formPhonePh' => '+62 812 3456 7890',
+        'formProductInterest' => 'Product / Solution of Interest',
+        'formProductInterestPh' => 'ClickHouse Cloud Migration (Oracle, BigQuery, PostgreSQL)',
+        'formContactMethod' => 'Preferred Contact Method',
+        'formConsent' => 'I agree to the privacy notice and data processing terms',
+        'formSubmit' => 'Request Assessment',
+        'formSubmitting' => 'Submitting...',
+        'formSuccess' => 'Thank you! Your request has been submitted.',
         'workbenchTitle' => 'ClickHouse Cloud Migration Workbench',
         'workbenchAlt' => 'ClickHouse Migration Tools APAC',
         'storyP1Before' => 'It is the second week of the month and the finance report is still running. It was built eight years ago on Oracle by a team that has mostly moved on. The PL/SQL that produces it runs to several hundred lines, and the one engineer who still understands it has asked, politely, not to be the person who changes it. Everyone agrees the warehouse should move. The project has been in the plan for two years. The reason it keeps slipping is a single sentence that comes up in every steering meeting: ',
@@ -258,6 +277,25 @@ $copy = [
             'Setiap langkah disetujui engineer',
             'Terekonsiliasi hingga ke sen',
         ],
+        'formTitle' => 'Jadwalkan Asesmen Satu Hari',
+        'formSubtitle' => 'Ceritakan kebutuhan data warehouse Anda dan tim APAC kami akan segera menghubungi.',
+        'formFullName' => 'Nama Lengkap',
+        'formFullNamePh' => 'Budi Santoso',
+        'formEmail' => 'Email Kantor',
+        'formEmailPh' => 'budi@perusahaan.co.id',
+        'formCompany' => 'Perusahaan',
+        'formCompanyPh' => 'PT Nusantara Data',
+        'formJobTitle' => 'Jabatan',
+        'formJobTitlePh' => 'Head of Data / Architect',
+        'formPhone' => 'Nomor Telepon / WhatsApp',
+        'formPhonePh' => '+62 812 3456 7890',
+        'formProductInterest' => 'Produk / Solusi yang Diminati',
+        'formProductInterestPh' => 'ClickHouse Cloud Migration (Oracle, BigQuery, PostgreSQL)',
+        'formContactMethod' => 'Metode Kontak Pilihan',
+        'formConsent' => 'Saya menyetujui pemberitahuan privasi dan ketentuan pemrosesan data',
+        'formSubmit' => 'Ajukan Asesmen',
+        'formSubmitting' => 'Mengirim...',
+        'formSuccess' => 'Terima kasih! Permintaan Anda telah berhasil dikirim.',
         'workbenchTitle' => 'ClickHouse Cloud Migration Workbench',
         'workbenchAlt' => 'ClickHouse Migration Tools APAC',
         'storyP1Before' => 'Sudah minggu kedua bulan berjalan dan laporan keuangan masih saja berjalan. Laporan itu dibangun delapan tahun lalu di Oracle oleh tim yang sebagian besar sudah pindah. Kode PL/SQL yang menghasilkannya mencapai ratusan baris, dan satu-satunya engineer yang masih memahaminya meminta dengan sopan agar bukan dia yang mengubahnya. Semua pihak sepakat data warehouse harus dipindahkan. Proyeknya sudah masuk rencana selama dua tahun. Alasan proyek ini terus tertunda adalah satu kalimat yang selalu muncul di setiap rapat pengarah: ',
@@ -559,7 +597,7 @@ $t = $copy[$lang];
                         class="rounded-full px-2.5 py-1 transition <?= $lang === 'id' ? 'bg-adi-navy text-white shadow-sm' : 'text-slate-600 hover:text-adi-blue' ?>"
                     >ID</a>
                 </div>
-                <a href="#assessment" class="hidden rounded-full bg-adi-cyan px-5 py-3 text-sm font-bold text-white shadow-lg shadow-cyan-500/20 transition hover:-translate-y-0.5 hover:bg-cyan-600 md:inline-flex">
+                <a href="#section-frm_migration_tool_clickhouse_apac_2" class="hidden rounded-full bg-adi-cyan px-5 py-3 text-sm font-bold text-white shadow-lg shadow-cyan-500/20 transition hover:-translate-y-0.5 hover:bg-cyan-600 md:inline-flex">
                     <?= e($t['ctaBook']) ?> <span class="ml-2">↗</span>
                 </a>
                 <button id="menuButton" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 text-adi-blue lg:hidden" aria-label="<?= e($t['navOpenAria']) ?>" aria-expanded="false" aria-controls="mobileMenu">
@@ -573,42 +611,256 @@ $t = $copy[$lang];
                 <a href="#approach"><?= e($t['navApproach']) ?></a>
                 <a href="#process"><?= e($t['navProcess']) ?></a>
                 <a href="#clickhouse"><?= e($t['navClickhouse']) ?></a>
-                <a href="#assessment" class="font-bold text-adi-cyan"><?= e($t['ctaBook']) ?> ↗</a>
+                <a href="#section-frm_migration_tool_clickhouse_apac_2" class="font-bold text-adi-cyan"><?= e($t['ctaBook']) ?> ↗</a>
             </nav>
         </div>
     </header>
 
     <main>
-        <!-- Hero -->
-        <section class="hero-grid relative isolate overflow-hidden bg-gradient-to-br from-white via-sky-50 to-blue-50">
-            <div class="pointer-events-none absolute -right-32 -top-28 -z-10 h-[520px] w-[520px] rounded-full bg-cyan-300/20 blur-3xl"></div>
-            <div class="pointer-events-none absolute -bottom-48 -left-24 -z-10 h-[420px] w-[420px] rounded-full bg-blue-300/20 blur-3xl"></div>
-            <div class="mx-auto max-w-5xl px-5 py-20 text-center lg:px-8 lg:py-28">
-                <div class="mb-7 inline-flex items-center gap-2 rounded-full border border-blue-100 bg-white/80 px-4 py-2 text-xs font-bold uppercase tracking-[.14em] text-adi-blue shadow-sm">
-                    <span class="h-2 w-2 rounded-full bg-adi-cyan"></span>
-                    <?= highlightBrackets($t['heroBadge']) ?>
+        <!-- Hero Section (2 Kolom: Kiri Narasi Landing Page, Kanan Form) -->
+        <section id="hero-migration-section" class="hero-grid relative isolate overflow-hidden bg-gradient-to-b from-adi-mist via-white to-blue-50/70 py-14 lg:py-20">
+            <!-- Dekorasi Glow & Dot Pattern selaras Landing Page -->
+            <div class="pointer-events-none absolute -right-24 -top-24 -z-10 h-96 w-96 rounded-full bg-adi-cyan/15 blur-3xl"></div>
+            <div class="pointer-events-none absolute -bottom-24 -left-24 -z-10 h-96 w-96 rounded-full bg-adi-blue/10 blur-3xl"></div>
+            <div class="dot-pattern pointer-events-none absolute right-8 top-8 -z-10 hidden h-32 w-32 lg:block"></div>
+
+            <div class="mx-auto grid max-w-7xl items-center gap-10 px-5 lg:grid-cols-[1.08fr_0.92fr] lg:gap-12 lg:px-8">
+                
+                <!-- KOLOM KIRI: Konten Hero Asli Landing Page -->
+                <div>
+                    <div class="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-white px-4 py-2 text-xs font-extrabold text-adi-blue shadow-sm">
+                        <span class="h-2 w-2 rounded-full bg-adi-cyan"></span>
+                        <span><?= e($t['heroBadge']) ?></span>
+                    </div>
+
+                    <h1 class="mt-6 text-3xl font-black leading-[1.12] tracking-tight text-adi-navy sm:text-5xl lg:text-[3.25rem]">
+                        <?= highlightBrackets($t['heroH1Lead']) ?>
+                        <span class="text-gradient block sm:inline"><?= highlightBrackets($t['heroH1Highlight']) ?></span>
+                    </h1>
+
+                    <p class="mt-6 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg">
+                        <?= highlightBrackets($t['heroSub']) ?>
+                    </p>
+
+                    <!-- Checklist Ticks -->
+                    <ul class="mt-7 space-y-3">
+                        <?php foreach ($t['heroTicks'] as $tick): ?>
+                        <li class="flex items-center gap-3 text-sm font-semibold text-adi-ink sm:text-base">
+                            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-cyan-50 text-adi-cyan ring-1 ring-cyan-200/80">
+                                <svg class="h-3.5 w-3.5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" /></svg>
+                            </span>
+                            <span><?= e($tick) ?></span>
+                        </li>
+                        <?php endforeach; ?>
+                    </ul>
+
+                    <div class="mt-8 flex flex-wrap items-center gap-4">
+                        <a href="#story" class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-6 py-3.5 text-sm font-bold text-adi-navy shadow-sm transition hover:border-adi-blue/40 hover:text-adi-blue">
+                            <?= e($t['heroCtaSecondary']) ?> <span>↓</span>
+                        </a>
+                    </div>
                 </div>
-                <h1 class="mx-auto max-w-4xl text-4xl font-black leading-[1.08] tracking-tight text-adi-navy sm:text-5xl lg:text-[3.75rem]">
-                    <?= highlightBrackets($t['heroH1Lead']) ?> <span class="text-gradient"><?= highlightBrackets($t['heroH1Highlight']) ?></span>
-                </h1>
-                <p class="mx-auto mt-7 max-w-2xl text-lg leading-8 text-slate-600">
-                    <?= highlightBrackets($t['heroSub']) ?>
-                </p>
-                <div class="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
-                    <a href="#assessment" class="inline-flex items-center justify-center rounded-full bg-adi-cyan px-7 py-4 text-sm font-extrabold text-white shadow-glow transition hover:-translate-y-1 hover:bg-cyan-600">
-                        <?= e($t['ctaBook']) ?> <span class="ml-3 text-lg">↗</span>
-                    </a>
-                    <a href="#story" class="inline-flex items-center justify-center rounded-full border border-slate-300 bg-white/80 px-7 py-4 text-sm font-bold text-adi-blue transition hover:border-adi-cyan hover:bg-white">
-                        <?= e($t['heroCtaSecondary']) ?> <span class="ml-2">↓</span>
-                    </a>
+
+                <!-- KOLOM KANAN: Card Form Selaras Warna Landing Page -->
+                <div id="section-frm_migration_tool_clickhouse_apac_2" class="scroll-mt-24 relative rounded-[1.75rem] border border-blue-100/90 bg-white p-6 shadow-soft sm:p-8">
+                    <!-- Garis Aksen Atas Brand Gradient -->
+                    <div class="brand-gradient absolute inset-x-8 top-0 h-1 rounded-b-full"></div>
+
+                    <div class="mb-6">
+                        <h2 class="text-xl font-black tracking-tight text-adi-navy sm:text-2xl"><?= e($t['formTitle']) ?></h2>
+                        <p class="mt-1.5 text-xs leading-relaxed text-slate-500 sm:text-sm"><?= e($t['formSubtitle']) ?></p>
+                    </div>
+
+                    <form id="form-frm_migration_tool_clickhouse_apac_2" class="space-y-4">
+                        <div class="grid gap-4 sm:grid-cols-2">
+                            <div>
+                                <label class="mb-1.5 block text-xs font-bold text-adi-ink">
+                                    <?= e($t['formFullName']) ?> <span class="text-adi-orange">*</span>
+                                </label>
+                                <input
+                                    type="text"
+                                    name="full_name"
+                                    placeholder="<?= e($t['formFullNamePh']) ?>"
+                                    required
+                                    class="w-full rounded-xl border border-slate-200 bg-adi-mist/60 px-3.5 py-2.5 text-sm text-adi-navy placeholder-slate-400 transition focus:border-adi-cyan focus:bg-white focus:outline-none focus:ring-4 focus:ring-adi-cyan/15"
+                                />
+                            </div>
+                            <div>
+                                <label class="mb-1.5 block text-xs font-bold text-adi-ink">
+                                    <?= e($t['formEmail']) ?> <span class="text-adi-orange">*</span>
+                                </label>
+                                <input
+                                    type="email"
+                                    name="email"
+                                    placeholder="<?= e($t['formEmailPh']) ?>"
+                                    required
+                                    class="w-full rounded-xl border border-slate-200 bg-adi-mist/60 px-3.5 py-2.5 text-sm text-adi-navy placeholder-slate-400 transition focus:border-adi-cyan focus:bg-white focus:outline-none focus:ring-4 focus:ring-adi-cyan/15"
+                                />
+                            </div>
+                        </div>
+
+                        <div class="grid gap-4 sm:grid-cols-2">
+                            <div>
+                                <label class="mb-1.5 block text-xs font-bold text-adi-ink">
+                                    <?= e($t['formCompany']) ?> <span class="text-adi-orange">*</span>
+                                </label>
+                                <input
+                                    type="text"
+                                    name="company"
+                                    placeholder="<?= e($t['formCompanyPh']) ?>"
+                                    required
+                                    class="w-full rounded-xl border border-slate-200 bg-adi-mist/60 px-3.5 py-2.5 text-sm text-adi-navy placeholder-slate-400 transition focus:border-adi-cyan focus:bg-white focus:outline-none focus:ring-4 focus:ring-adi-cyan/15"
+                                />
+                            </div>
+                            <div>
+                                <label class="mb-1.5 block text-xs font-bold text-adi-ink">
+                                    <?= e($t['formJobTitle']) ?> <span class="text-adi-orange">*</span>
+                                </label>
+                                <input
+                                    type="text"
+                                    name="job_title"
+                                    placeholder="<?= e($t['formJobTitlePh']) ?>"
+                                    required
+                                    class="w-full rounded-xl border border-slate-200 bg-adi-mist/60 px-3.5 py-2.5 text-sm text-adi-navy placeholder-slate-400 transition focus:border-adi-cyan focus:bg-white focus:outline-none focus:ring-4 focus:ring-adi-cyan/15"
+                                />
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="mb-1.5 block text-xs font-bold text-adi-ink">
+                                <?= e($t['formPhone']) ?> <span class="text-adi-orange">*</span>
+                            </label>
+                            <input
+                                type="tel"
+                                name="phone"
+                                placeholder="<?= e($t['formPhonePh']) ?>"
+                                required
+                                class="w-full rounded-xl border border-slate-200 bg-adi-mist/60 px-3.5 py-2.5 text-sm text-adi-navy placeholder-slate-400 transition focus:border-adi-cyan focus:bg-white focus:outline-none focus:ring-4 focus:ring-adi-cyan/15"
+                            />
+                        </div>
+
+                        <div>
+                            <label class="mb-1.5 block text-xs font-bold text-adi-ink">
+                                <?= e($t['formProductInterest']) ?> <span class="text-adi-orange">*</span>
+                            </label>
+                            <input
+                                type="text"
+                                name="product_interest"
+                                placeholder="<?= e($t['formProductInterestPh']) ?>"
+                                required
+                                class="w-full rounded-xl border border-slate-200 bg-adi-mist/60 px-3.5 py-2.5 text-sm text-adi-navy placeholder-slate-400 transition focus:border-adi-cyan focus:bg-white focus:outline-none focus:ring-4 focus:ring-adi-cyan/15"
+                            />
+                        </div>
+
+                        <div>
+                            <span class="mb-1.5 block text-xs font-bold text-adi-ink"><?= e($t['formContactMethod']) ?></span>
+                            <div class="grid grid-cols-3 gap-2.5">
+                                <label class="flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-slate-200 bg-adi-mist/60 px-3 py-2 text-xs font-semibold text-slate-700 transition hover:border-adi-cyan/60 hover:bg-white has-[:checked]:border-adi-blue has-[:checked]:bg-blue-50/80 has-[:checked]:text-adi-blue">
+                                    <input type="radio" name="preferred_contact" value="Email" class="accent-[#0056B3]" />
+                                    <span>Email</span>
+                                </label>
+                                <label class="flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-slate-200 bg-adi-mist/60 px-3 py-2 text-xs font-semibold text-slate-700 transition hover:border-adi-cyan/60 hover:bg-white has-[:checked]:border-adi-blue has-[:checked]:bg-blue-50/80 has-[:checked]:text-adi-blue">
+                                    <input type="radio" name="preferred_contact" value="Phone" class="accent-[#0056B3]" />
+                                    <span>Phone</span>
+                                </label>
+                                <label class="flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-slate-200 bg-adi-mist/60 px-3 py-2 text-xs font-semibold text-slate-700 transition hover:border-adi-cyan/60 hover:bg-white has-[:checked]:border-adi-blue has-[:checked]:bg-blue-50/80 has-[:checked]:text-adi-blue">
+                                    <input type="radio" name="preferred_contact" value="WhatsApp" class="accent-[#0056B3]" />
+                                    <span>WhatsApp</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="pt-1">
+                            <label class="flex cursor-pointer items-start gap-2.5 text-xs leading-relaxed text-slate-600">
+                                <input type="checkbox" name="consent" value="true" required class="mt-0.5 h-4 w-4 shrink-0 rounded border-slate-300 accent-[#0056B3]" />
+                                <span><?= e($t['formConsent']) ?> <span class="text-adi-orange">*</span></span>
+                            </label>
+                        </div>
+
+                        <!-- Honeypot Anti-Spam -->
+                        <div style="position:absolute;left:-9999px;" aria-hidden="true">
+                            <input type="text" name="_hp_website" tabindex="-1" autocomplete="off" />
+                        </div>
+
+                        <button
+                            type="submit"
+                            class="w-full rounded-full bg-adi-cyan px-6 py-3.5 text-sm font-extrabold text-white shadow-lg shadow-cyan-500/25 transition hover:-translate-y-0.5 hover:bg-adi-blue focus:outline-none focus:ring-4 focus:ring-adi-cyan/30"
+                        >
+                            <?= e($t['formSubmit']) ?> <span class="ml-1">↗</span>
+                        </button>
+
+                        <p id="status-frm_migration_tool_clickhouse_apac_2" class="min-h-[18px] text-center text-xs font-semibold"></p>
+                    </form>
                 </div>
-                <div class="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm font-semibold text-slate-500">
-                    <?php foreach ($t['heroTicks'] as $tick): ?>
-                    <span class="inline-flex items-center gap-2"><span class="text-adi-cyan">✓</span> <?= highlightBrackets($tick) ?></span>
-                    <?php endforeach; ?>
-                </div>
+
             </div>
         </section>
+
+        <script>
+        (function () {
+          const formEl = document.getElementById("form-frm_migration_tool_clickhouse_apac_2");
+          const statusEl = document.getElementById("status-frm_migration_tool_clickhouse_apac_2");
+          const endpoint = "http://localhost:8000/api/public/forms/frm_migration_tool_clickhouse_apac_2/submissions";
+
+          formEl.addEventListener("submit", async function (e) {
+            e.preventDefault();
+            statusEl.textContent = <?= json_encode($t['formSubmitting']) ?>;
+            statusEl.style.color = "#475569";
+
+            const fd = new FormData(formEl);
+            const data = {};
+            formEl.querySelectorAll("input, select, textarea").forEach(function (el) {
+              if (!el.name) return;
+              if (el.type === "checkbox") {
+                const group = formEl.querySelectorAll('input[type="checkbox"][name="' + el.name + '"]');
+                if (group.length > 1) {
+                  data[el.name] = Array.from(group).filter(c => c.checked).map(c => c.value);
+                } else {
+                  data[el.name] = el.checked;
+                }
+              } else if (el.type === "radio") {
+                if (el.checked) data[el.name] = el.value;
+              } else {
+                data[el.name] = fd.get(el.name) || "";
+              }
+            });
+
+            const params = new URLSearchParams(window.location.search);
+            const metadata = {
+              page_url: window.location.href,
+              referrer: document.referrer || null,
+              utm_source: params.get("utm_source"),
+              utm_medium: params.get("utm_medium"),
+              utm_campaign: params.get("utm_campaign"),
+              utm_content: params.get("utm_content"),
+              utm_term: params.get("utm_term"),
+            };
+
+            try {
+              const res = await fetch(endpoint, {
+                method: "POST",
+                headers: {
+                  "Content-Type": "application/json",
+                  "Idempotency-Key": (crypto.randomUUID ? crypto.randomUUID() : String(Date.now())),
+                },
+                body: JSON.stringify({ data, metadata }),
+              });
+              const json = await res.json();
+              if (!res.ok) {
+                const msg = json?.detail?.errors ? Object.values(json.detail.errors).join(", ") : (json?.detail || "Submission failed");
+                throw new Error(msg);
+              }
+              statusEl.textContent = json.message || <?= json_encode($t['formSuccess']) ?>;
+              statusEl.style.color = "#059669";
+              formEl.reset();
+              if (json.redirect_url) window.location.href = json.redirect_url;
+            } catch (err) {
+              statusEl.textContent = err.message || "Failed to submit form";
+              statusEl.style.color = "#dc2626";
+            }
+          });
+        })();
+        </script>
 
         <!-- Hero Preview / Perspective Showcase -->
         <section class="relative isolate overflow-hidden bg-gradient-to-b from-blue-50/70 via-white to-white py-14 lg:py-20">
@@ -830,7 +1082,6 @@ $t = $copy[$lang];
                     <p class="mt-4 text-base leading-8 text-slate-600"><?= highlightBrackets($t['clickhouseIntro2']) ?></p>
                 </div>
 
-
                 <div class="mt-14 grid gap-5 md:grid-cols-2">
                     <?php foreach ($t['platformBenefits'] as $index => $benefit): ?>
                     <article class="rounded-3xl border border-white bg-white p-7 shadow-sm sm:p-9">
@@ -851,6 +1102,7 @@ $t = $copy[$lang];
                 </div>
             </div>
         </section>
+
         <!-- Delivery credibility / What to take away -->
         <section class="bg-white py-20 lg:py-24">
             <div class="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-[.8fr_1.2fr] lg:items-center lg:px-8">
@@ -876,8 +1128,8 @@ $t = $copy[$lang];
                     <p class="mt-5 text-base leading-8 text-slate-300"><?= highlightBrackets($t['ctaText']) ?></p>
                 </div>
                 <div class="flex flex-col gap-3 sm:flex-row lg:flex-col">
-                    <a href="<?= e($contactUrl) ?>" class="inline-flex min-w-56 items-center justify-center rounded-full bg-adi-cyan px-7 py-4 text-sm font-extrabold text-white shadow-lg shadow-cyan-500/20 transition hover:-translate-y-1 hover:bg-cyan-600"><?= e($t['ctaBook']) ?> ↗</a>
-                    <a href="mailto:<?= e($contactEmail) ?>" class="inline-flex min-w-56 items-center justify-center rounded-full border border-white/25 px-7 py-4 text-sm font-bold text-white transition hover:bg-white/10"><?= e($contactEmail) ?></a>
+                    <a href="#section-frm_migration_tool_clickhouse_apac_2" class="inline-flex min-w-56 items-center justify-center rounded-full bg-adi-cyan px-7 py-4 text-sm font-extrabold text-white shadow-lg shadow-cyan-500/20 transition hover:-translate-y-1 hover:bg-cyan-600"><?= e($t['ctaBook']) ?> ↗</a>
+                    <!-- <a href="mailto:<?= e($contactEmail) ?>" class="inline-flex min-w-56 items-center justify-center rounded-full border border-white/25 px-7 py-4 text-sm font-bold text-white transition hover:bg-white/10"><?= e($contactEmail) ?></a> -->
                 </div>
             </div>
         </section>
