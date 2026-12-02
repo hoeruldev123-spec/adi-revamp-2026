@@ -63,9 +63,6 @@ $copy = [
         'formJobTitlePh' => 'Head of Data / Architect',
         'formPhone' => 'Phone Number',
         'formPhonePh' => '+62 812 3456 7890',
-        'formProductInterest' => 'Product / Solution of Interest',
-        'formProductInterestPh' => 'ClickHouse Cloud Migration (Oracle, BigQuery, PostgreSQL)',
-        'formContactMethod' => 'Preferred Contact Method',
         'formConsent' => 'I agree to the privacy notice and data processing terms',
         'formSubmit' => 'Request Assessment',
         'formSubmitting' => 'Submitting...',
@@ -289,9 +286,6 @@ $copy = [
         'formJobTitlePh' => 'Head of Data / Architect',
         'formPhone' => 'Nomor Telepon / WhatsApp',
         'formPhonePh' => '+62 812 3456 7890',
-        'formProductInterest' => 'Produk / Solusi yang Diminati',
-        'formProductInterestPh' => 'ClickHouse Cloud Migration (Oracle, BigQuery, PostgreSQL)',
-        'formContactMethod' => 'Metode Kontak Pilihan',
         'formConsent' => 'Saya menyetujui pemberitahuan privasi dan ketentuan pemrosesan data',
         'formSubmit' => 'Ajukan Asesmen',
         'formSubmitting' => 'Mengirim...',
@@ -597,7 +591,7 @@ $t = $copy[$lang];
                         class="rounded-full px-2.5 py-1 transition <?= $lang === 'id' ? 'bg-adi-navy text-white shadow-sm' : 'text-slate-600 hover:text-adi-blue' ?>"
                     >ID</a>
                 </div>
-                <a href="#section-frm_migration_tool_clickhouse_apac_2" class="hidden rounded-full bg-adi-cyan px-5 py-3 text-sm font-bold text-white shadow-lg shadow-cyan-500/20 transition hover:-translate-y-0.5 hover:bg-cyan-600 md:inline-flex">
+                <a href="#section-frm_migration_tool_clickhouse_apac" class="hidden rounded-full bg-adi-cyan px-5 py-3 text-sm font-bold text-white shadow-lg shadow-cyan-500/20 transition hover:-translate-y-0.5 hover:bg-cyan-600 md:inline-flex">
                     <?= e($t['ctaBook']) ?> <span class="ml-2">↗</span>
                 </a>
                 <button id="menuButton" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 text-adi-blue lg:hidden" aria-label="<?= e($t['navOpenAria']) ?>" aria-expanded="false" aria-controls="mobileMenu">
@@ -611,7 +605,7 @@ $t = $copy[$lang];
                 <a href="#approach"><?= e($t['navApproach']) ?></a>
                 <a href="#process"><?= e($t['navProcess']) ?></a>
                 <a href="#clickhouse"><?= e($t['navClickhouse']) ?></a>
-                <a href="#section-frm_migration_tool_clickhouse_apac_2" class="font-bold text-adi-cyan"><?= e($t['ctaBook']) ?> ↗</a>
+                <a href="#section-frm_migration_tool_clickhouse_apac" class="font-bold text-adi-cyan"><?= e($t['ctaBook']) ?> ↗</a>
             </nav>
         </div>
     </header>
@@ -662,7 +656,7 @@ $t = $copy[$lang];
                 </div>
 
                 <!-- KOLOM KANAN: Card Form Selaras Warna Landing Page -->
-                <div id="section-frm_migration_tool_clickhouse_apac_2" class="scroll-mt-24 relative rounded-[1.75rem] border border-blue-100/90 bg-white p-6 shadow-soft sm:p-8">
+                <div id="section-frm_migration_tool_clickhouse_apac" class="scroll-mt-24 relative rounded-[1.75rem] border border-blue-100/90 bg-white p-6 shadow-soft sm:p-8">
                     <!-- Garis Aksen Atas Brand Gradient -->
                     <div class="brand-gradient absolute inset-x-8 top-0 h-1 rounded-b-full"></div>
 
@@ -671,7 +665,7 @@ $t = $copy[$lang];
                         <p class="mt-1.5 text-xs leading-relaxed text-slate-500 sm:text-sm"><?= e($t['formSubtitle']) ?></p>
                     </div>
 
-                    <form id="form-frm_migration_tool_clickhouse_apac_2" class="space-y-4">
+                    <form id="form-frm_migration_tool_clickhouse_apac" class="space-y-4">
                         <div class="grid gap-4 sm:grid-cols-2">
                             <div>
                                 <label class="mb-1.5 block text-xs font-bold text-adi-ink">
@@ -739,37 +733,6 @@ $t = $copy[$lang];
                             />
                         </div>
 
-                        <div>
-                            <label class="mb-1.5 block text-xs font-bold text-adi-ink">
-                                <?= e($t['formProductInterest']) ?> <span class="text-adi-orange">*</span>
-                            </label>
-                            <input
-                                type="text"
-                                name="product_interest"
-                                placeholder="<?= e($t['formProductInterestPh']) ?>"
-                                required
-                                class="w-full rounded-xl border border-slate-200 bg-adi-mist/60 px-3.5 py-2.5 text-sm text-adi-navy placeholder-slate-400 transition focus:border-adi-cyan focus:bg-white focus:outline-none focus:ring-4 focus:ring-adi-cyan/15"
-                            />
-                        </div>
-
-                        <div>
-                            <span class="mb-1.5 block text-xs font-bold text-adi-ink"><?= e($t['formContactMethod']) ?></span>
-                            <div class="grid grid-cols-3 gap-2.5">
-                                <label class="flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-slate-200 bg-adi-mist/60 px-3 py-2 text-xs font-semibold text-slate-700 transition hover:border-adi-cyan/60 hover:bg-white has-[:checked]:border-adi-blue has-[:checked]:bg-blue-50/80 has-[:checked]:text-adi-blue">
-                                    <input type="radio" name="preferred_contact" value="Email" class="accent-[#0056B3]" />
-                                    <span>Email</span>
-                                </label>
-                                <label class="flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-slate-200 bg-adi-mist/60 px-3 py-2 text-xs font-semibold text-slate-700 transition hover:border-adi-cyan/60 hover:bg-white has-[:checked]:border-adi-blue has-[:checked]:bg-blue-50/80 has-[:checked]:text-adi-blue">
-                                    <input type="radio" name="preferred_contact" value="Phone" class="accent-[#0056B3]" />
-                                    <span>Phone</span>
-                                </label>
-                                <label class="flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-slate-200 bg-adi-mist/60 px-3 py-2 text-xs font-semibold text-slate-700 transition hover:border-adi-cyan/60 hover:bg-white has-[:checked]:border-adi-blue has-[:checked]:bg-blue-50/80 has-[:checked]:text-adi-blue">
-                                    <input type="radio" name="preferred_contact" value="WhatsApp" class="accent-[#0056B3]" />
-                                    <span>WhatsApp</span>
-                                </label>
-                            </div>
-                        </div>
-
                         <div class="pt-1">
                             <label class="flex cursor-pointer items-start gap-2.5 text-xs leading-relaxed text-slate-600">
                                 <input type="checkbox" name="consent" value="true" required class="mt-0.5 h-4 w-4 shrink-0 rounded border-slate-300 accent-[#0056B3]" />
@@ -789,7 +752,7 @@ $t = $copy[$lang];
                             <?= e($t['formSubmit']) ?> <span class="ml-1">↗</span>
                         </button>
 
-                        <p id="status-frm_migration_tool_clickhouse_apac_2" class="min-h-[18px] text-center text-xs font-semibold"></p>
+                        <p id="status-frm_migration_tool_clickhouse_apac" class="min-h-[18px] text-center text-xs font-semibold"></p>
                     </form>
                 </div>
 
@@ -798,9 +761,9 @@ $t = $copy[$lang];
 
         <script>
         (function () {
-          const formEl = document.getElementById("form-frm_migration_tool_clickhouse_apac_2");
-          const statusEl = document.getElementById("status-frm_migration_tool_clickhouse_apac_2");
-          const endpoint = "http://localhost:8000/api/public/forms/frm_migration_tool_clickhouse_apac_2/submissions";
+          const formEl = document.getElementById("form-frm_migration_tool_clickhouse_apac");
+          const statusEl = document.getElementById("status-frm_migration_tool_clickhouse_apac");
+          const endpoint = "https://email-report.alldataint.com/api/public/forms/frm_migration_tool_clickhouse_apac/submissions";
 
           formEl.addEventListener("submit", async function (e) {
             e.preventDefault();
@@ -1128,7 +1091,7 @@ $t = $copy[$lang];
                     <p class="mt-5 text-base leading-8 text-slate-300"><?= highlightBrackets($t['ctaText']) ?></p>
                 </div>
                 <div class="flex flex-col gap-3 sm:flex-row lg:flex-col">
-                    <a href="#section-frm_migration_tool_clickhouse_apac_2" class="inline-flex min-w-56 items-center justify-center rounded-full bg-adi-cyan px-7 py-4 text-sm font-extrabold text-white shadow-lg shadow-cyan-500/20 transition hover:-translate-y-1 hover:bg-cyan-600"><?= e($t['ctaBook']) ?> ↗</a>
+                    <a href="#section-frm_migration_tool_clickhouse_apac" class="inline-flex min-w-56 items-center justify-center rounded-full bg-adi-cyan px-7 py-4 text-sm font-extrabold text-white shadow-lg shadow-cyan-500/20 transition hover:-translate-y-1 hover:bg-cyan-600"><?= e($t['ctaBook']) ?> ↗</a>
                     <!-- <a href="mailto:<?= e($contactEmail) ?>" class="inline-flex min-w-56 items-center justify-center rounded-full border border-white/25 px-7 py-4 text-sm font-bold text-white transition hover:bg-white/10"><?= e($contactEmail) ?></a> -->
                 </div>
             </div>
