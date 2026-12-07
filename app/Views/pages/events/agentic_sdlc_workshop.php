@@ -618,7 +618,7 @@ $rundown = [
         </div>
       </div>
 
-      <!-- Speaker 2: Nadhira Pratama -->
+      <!-- Speaker 2: Nadhira Pramatma -->
       <div
         class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 text-center group hover:border-alldata hover:shadow-lg transition-all duration-300"
       >
@@ -627,7 +627,7 @@ $rundown = [
         >
           <img
             src="https://alldataint.com/assets/images/events/speakers/nadhira.webp"
-            alt="Nadhira Pratama"
+            alt="Nadhira Pramatma"
             class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
             loading="lazy"
           />
@@ -635,7 +635,7 @@ $rundown = [
 
         <div class="min-h-[90px] flex flex-col items-center justify-start">
           <h3 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-alldata transition mb-1">
-            Nadhira Pratama
+            Nadhira Pramatma
           </h3>
 
           <p class="text-xs text-slate-500 font-medium mb-2">
