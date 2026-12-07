@@ -40,7 +40,7 @@
         <div class="row justify-content-center mb-5">
             <div class="col-lg-8 text-center">
                 <p class="mb-5">
-                    We are committed to operating with the highest standards in information security, occupational health and safety, and environmental management. Our <strong>ISO 27001:2022, ISO 45001:2018,</strong> <strong>ISO 14001:2015,</strong> and <strong>ISO 37001:2026</strong> certifications reflect our dedication to safeguarding data confidentiality, data integrity, creating a safe workplace, and preserving the environment. We continuously innovate and improve to meet global standards and earn the trust of our clients.
+                    We are committed to operating with the highest standards in information security, occupational health and safety, and environmental management. Our <strong>ISO 27001:2022, ISO 45001:2018,</strong> <strong>ISO 14001:2015,</strong> and <strong>ISO 37001:2016</strong> certifications reflect our dedication to safeguarding data confidentiality, data integrity, creating a safe workplace, and preserving the environment. We continuously innovate and improve to meet global standards and earn the trust of our clients.
                 </p>
             </div>
         </div>
