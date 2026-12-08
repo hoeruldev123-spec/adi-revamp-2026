@@ -24,7 +24,7 @@ $rundown = [
     ['13:30 – 13:50', 'Kiro + Postman Power', 'Generating a Postman collection directly from the codebase, running tests inline, and keeping collections in sync.'],
     ['13:50 – 14:05', 'Fold Governance into the Kiro Powers', 'Showing how Postman Catalog boundaries and Kiro steering files constrain what the agent can generate.'],
     ['14:05 – 14:20', 'The Agentic SDLC with Kiro', 'Spec-driven loop (requirements to design to tasks) plus the Postman Power feedback loop: code changes → hooks trigger test generation → collections stay in sync.'],
-    ['14:20 – 14:50', 'Industry Breakout', 'Three parallel discussion tracks: financial services, retail, and digital native.'],
+    ['14:20 – 14:50', 'Panel Discussion', 'An engaging discussion featuring speakers sharing insights, experiences, and perspectives on relevant topics, followed by an interactive exchange of ideas with the audience.'],
     ['15:00 – 15:15', 'Q&A: Open Discussion', 'Open discussion and audience Q&A.'],
     ['15:15 – 15:25', 'Product Offering: AWS & Postman', 'Introduction to AWS and Postman product offerings, including bundling and pricing options.'],
 ];
