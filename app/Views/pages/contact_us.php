@@ -60,7 +60,7 @@
 
                                     <div>
                                         <h5 class="mb-2">Email</h5>
-                                        <a href="mailto:info@alldataint.com" class="text-decoration-none">
+                                        <!-- <a href="mailto:info@alldataint.com" class="text-decoration-none"> -->
                                             <p class="text-muted mb-0">info@alldataint.com</p>
                                         </a>
                                     </div>
